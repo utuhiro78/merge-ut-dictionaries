@@ -153,8 +153,8 @@ def generate_jawiki_hit_dict():
         'jawiki-latest-pages-articles-multistream-index.txt.bz2-rss.xml'
 
     headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) \
-        Chrome/91.0.4472.124"}
+        "User-Agent": "merge-ut-dictionaries/1.0 \
+        (https://github.com/utuhiro78/merge-ut-dictionaries)"}
 
     try:
         req = urllib.request.Request(url, headers=headers)
