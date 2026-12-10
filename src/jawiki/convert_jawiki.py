@@ -52,8 +52,12 @@ def generate_jawiki_dict():
         'jawiki-latest-pages-articles-multistream.xml.bz2-rss.xml'
 
     headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) \
-        Chrome/91.0.4472.124"}
+        "User-Agent": (
+            "convert_jawiki.py/1.0 "
+            "(https://github.com/utuhiro78/merge-ut-dictionaries/tree/main/"
+            "src/jawiki)"
+        )
+    }
 
     try:
         req = urllib.request.Request(url, headers=headers)
